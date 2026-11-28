@@ -166,14 +166,14 @@
                 {
                     "type": "git",
                     "url": "https://github.com/xiaoyifang/goldendict-ng.git",
-                    "commit": "a7ffc89ca2ca8f7cb8e5ed84cdf92121cf78b6bd",
+                    "commit": "ebcc97a9193b6fce53466dc3b864a0e84087e337",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d\\.]+)(?:[-_]Release\\.[a-f0-9]+)?$",
                         "is-main-source": true,
                         "version-scheme": "semantic"
                     },
-                    "tag": "v26.11.0"
+                    "tag": "v26.11.1"
                 }
             ]
         }
