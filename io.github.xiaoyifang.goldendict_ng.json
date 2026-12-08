@@ -85,8 +85,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://oligarchy.co.uk/xapian/2.2.0/xapian-core-2.2.0.tar.xz",
-                    "sha256": "9b6dafef9fbdb20a49c7a918279fb3acefa2a9d7cb2b5ffd06846d4cf345f595",
+                    "url": "https://oligarchy.co.uk/xapian/2.2.1/xapian-core-2.2.1.tar.xz",
+                    "sha256": "3e8bc925832ebb89e06dfb7f90af2be9ae08fe7c9e3f82601ddb9170557687f6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 15919,
