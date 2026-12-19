@@ -112,8 +112,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/openzim/libzim.git",
-                    "tag": "9.8.2",
-                    "commit": "26ec526f74e8342a40da5ab14e364546988e0e1a",
+                    "tag": "9.9.0",
+                    "commit": "409793a9aa5bac638ab506e8f5d01ef1dfc96045",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 20193,
