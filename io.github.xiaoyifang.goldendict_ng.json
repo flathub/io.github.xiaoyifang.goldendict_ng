@@ -135,8 +135,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/marzer/tomlplusplus.git",
-                    "tag": "v3.5.1",
-                    "commit": "efd80e03356af65c7d4e61c56ffb326b34f8d0f4",
+                    "tag": "v3.5.2",
+                    "commit": "2a9b0e63044640a395b332620f55a31b0468c055",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$",
@@ -166,14 +166,14 @@
                 {
                     "type": "git",
                     "url": "https://github.com/xiaoyifang/goldendict-ng.git",
-                    "commit": "430a305326b053461cdb8f1bc1a85f6284810006",
+                    "commit": "19ec72d42f6998b72a289542341d41bedbd106bd",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d\\.]+)(?:[-_]Release\\.[a-f0-9]+)?$",
                         "is-main-source": true,
                         "version-scheme": "semantic"
                     },
-                    "tag": "v26.11.2"
+                    "tag": "v26.11.3"
                 }
             ]
         }
